@@ -1,0 +1,9 @@
+kit/
+BUILD-NOTES.md
+GRADE-*.md
+muse-usage.jsonl
+submit-log*.txt
+transcripts.tar.gz
+prompt-stage-*.txt
+__pycache__/
+*.pyc
