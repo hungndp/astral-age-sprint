@@ -20,14 +20,14 @@ OUT = os.path.join(HERE, "video.mp4")
 
 # The 8 stills, in story order. Filenames are the media-generation outputs.
 SCENES = [
-    "media-generation-scene1-opening-stargazer-fix2-0-13c213b5-dfda-458f-8ee6-3f52121c6614.webp",
-    "media-generation-scene2-constellation-map-0-e575b0c9-ae9d-4f85-912b-cf9c3b1d5a82.webp",
-    "media-generation-scene3-star-orb-fix-0-8b1b4f36-4339-462d-b424-29bed6c6e9bf.webp",
-    "media-generation-scene4-neon-portal-0-f8d7a253-5c7c-4d50-8696-960639e09e1e.webp",
-    "media-generation-scene5-astral-temple-0-dde9cd67-b82c-425d-9fd1-86c1d3f304d6.webp",
-    "media-generation-scene6-star-whale-0-531ca31a-cdf2-42ab-8450-3a39c65bcee1.webp",
-    "media-generation-scene7-star-heart-fix-0-20e44d91-4829-446f-a1d3-fef250c1ef79.webp",
-    "media-generation-scene8-dawn-closing-0-b1382d43-f941-4831-8645-8896b3db9d1b.webp",
+    "scene1-opening-medium-v2.1-grain.webp",
+    "scene2-constellation-map-v2-grain.webp",
+    "scene3-star-orb-v2-grain.webp",
+    "scene4-neon-portal-v2-grain.webp",
+    "scene5-temple-wide-v2-grain.webp",
+    "scene6-star-whale-v2-grain.webp",
+    "scene7-star-heart-v2-grain.webp",
+    "scene8-dawn-closing-v2-grain.webp",
 ]
 
 FPS = 30
